@@ -18,9 +18,9 @@ OWNER_USERNAME = getenv("OWNER_USERNAME","@x8Ahad")
 # --------------------------------------------------------
 BOT_USERNAME = getenv("BOT_USERNAME" , "Ivanxmusics_bot")
 # --------------------------------------------------------
-BOT_NAME = getenv("BOT_NAME" , "『'🥀ɪᴠᴀɴ✘ᴍᴜsɪᴄ , 』")
+BOT_NAME = getenv("BOT_NAME" , "『'Heer, 』")
 # ---------------------------------------------------------
-ASSUSERNAME = getenv("ASSUSERNAME" , "Ivanxmusic")
+ASSUSERNAME = getenv("ASSUSERNAME" , "Laddo_music")
 # ---------------------------------------------------------
 
 
@@ -35,10 +35,10 @@ DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 17000))
 # ----------------------------------------------------------------
 
 # ----------------------------------------------------------------
-LOGGER_ID = int(getenv("LOGGER_ID", "-1002759072638"))
+LOGGER_ID = int(getenv("LOGGER_ID", "-1003107095218"))
 # ----------------------------------------------------------------
 # ----------------------------------------------------------------
-OWNER_ID = int(getenv("OWNER_ID", "7550591956"))
+OWNER_ID = int(getenv("OWNER_ID", "8421110576"))
 # -----------------------------------------------------------------
 # -----------------------------------------------------------------
 
@@ -53,7 +53,7 @@ HEROKU_API_KEY = getenv("HEROKU_API_KEY")
 # ----------------------------------------------------------------
 UPSTREAM_REPO = getenv(
     "UPSTREAM_REPO",
-    "https://github.com/Ahad6626/NishaMusic",
+    "https://github.com/mishuMUSICOPYT/Laddo",
 )
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 GIT_TOKEN = getenv(
@@ -67,8 +67,8 @@ GIT_TOKEN = getenv(
 
 # ------------------------------------------------------------------------
 # -------------------------------------------------------------------------
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/PIKACHU_MUSIC_UPDATES")
-SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/+556WNtexe-JkODhl")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/LADDO_MUSIC_UPDATES")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/LADDO_MUSIC_UPDATES")
 # ------------------------------------------------------------------------------
 # -------------------------------------------------------------------------------
 
